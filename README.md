@@ -7,13 +7,14 @@
 **40+ free, private, browser-based PDF tools.**  
 Zero uploads. Zero watermarks. Zero sign-ups. Zero daily limits.
 
-[![Tools](https://img.shields.io/badge/PDF%20Tools-40%2B%20Free-D94826?style=for-the-badge)](https://github.com/meerrahil167-creator/my-type-pdf)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-my--type--pdf.vercel.app-000000?style=for-the-badge&logo=vercel)](https://my-type-pdf.vercel.app/)
+[![Tools](https://img.shields.io/badge/PDF%20Tools-40%2B%20Free-D94826?style=for-the-badge)](https://my-type-pdf.vercel.app/#all-tools)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Client--Side-10B981?style=for-the-badge)](#why-my-type-pdf)
 [![Encryption](https://img.shields.io/badge/Security-AES--256-0F172A?style=for-the-badge)](#security--privacy-tools)
 [![Offline](https://img.shields.io/badge/PWA-Offline%20Ready-6366F1?style=for-the-badge)](#seo--pwa-features)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
 
-[Explore Tools](#-all-40-free-pdf-tools) · [Why My Type PDF?](#-why-my-type-pdf) · [Quick Start](#-quick-start) · [Deploy](#-deploy-in-60-seconds) · [Contributing](./CONTRIBUTING.md)
+[**Live Website →**](https://my-type-pdf.vercel.app/) · [Explore Tools](#-all-40-free-pdf-tools) · [Why My Type PDF?](#-why-my-type-pdf) · [Quick Start](#-quick-start) · [Contributing](./CONTRIBUTING.md)
 
 </div>
 

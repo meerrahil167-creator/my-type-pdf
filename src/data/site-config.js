@@ -9,7 +9,7 @@ export const SITE = {
   tagline: "Free, Private, Client-Side PDF Toolkit",
   description:
     "My Type PDF offers 40+ free browser-based PDF tools with zero uploads, zero watermarks, and zero sign-ups. Merge, split, compress, edit, sign, redact, encrypt (AES-256), scan, batch process, generate GST invoices, and convert Markdown/HTML/CSV/Images locally on your device.",
-  url: "https://mytypepdf.com",
+  url: "https://my-type-pdf.vercel.app",
   email: "hello@mytypepdf.com",
   author: "My Type PDF",
   locale: "en_US",

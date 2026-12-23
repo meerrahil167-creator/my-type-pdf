@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mytypepdf.com/sitemap.xml
+Sitemap: https://my-type-pdf.vercel.app/sitemap.xml
