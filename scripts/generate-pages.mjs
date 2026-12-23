@@ -159,6 +159,7 @@ function pageShell({ canonicalPath, title, description, keywords = "", schemas =
   ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ""}
   <meta name="author" content="${esc(SITE.author)}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  ${SITE.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleSiteVerification)}">` : ""}
   <meta name="theme-color" content="${SITE.themeDark}">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="${esc(SITE.shortName)}">

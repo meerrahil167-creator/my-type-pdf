@@ -18,6 +18,7 @@ export const SITE = {
   themeLight: "#F7F5F0",
   accent: "#D94826",
   socialHandle: "@mytypepdf",
+  googleSiteVerification: "SKN2qxwe0atlQQvzS__NIX3fT96Hh_jT-CVBdQZGe98",
 };
 
 export const CATEGORIES = [
